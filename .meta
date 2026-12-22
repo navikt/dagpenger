@@ -2,7 +2,6 @@
   "projects": {
     "meldekort-api": "git@github.com:navikt/meldekort-api.git",
     "dagpenger-joark-mottak": "git@github.com:navikt/dagpenger-joark-mottak.git",
-    "dagpenger-events": "git@github.com:navikt/dagpenger-events.git",
     "dp-regel-api": "git@github.com:navikt/dp-regel-api.git",
     "dp-inntekt": "git@github.com:navikt/dp-inntekt.git",
     "dp-regel-api-arena-adapter": "git@github.com:navikt/dp-regel-api-arena-adapter.git",
@@ -88,9 +87,11 @@
     "dp-arena-innsyn-klient": "git@github.com:navikt/dp-arena-innsyn-klient.git",
     "dp-stpeter": "git@github.com:navikt/dp-stpeter.git",
     "dp-renovate": "git@github.com:navikt/dp-renovate.git",
-    "dp-meldekort": "git@github.com:navikt/dp-meldekort.git",
     "dp-tilbakekreving": "git@github.com:navikt/dp-tilbakekreving.git",
+    "dp-oppslag-tiltak": "git@github.com:navikt/dp-oppslag-tiltak.git",
     "dp-historikk-pdf": "git@github.com:navikt/dp-historikk-pdf.git",
-    "dagpenger-dataanalyse-etl": "git@github.com:navikt/dagpenger-dataanalyse-etl.git"
+    "dagpenger-dataanalyse-etl": "git@github.com:navikt/dagpenger-dataanalyse-etl.git",
+    "dp-permittering-statistikk": "git@github.com:navikt/dp-permittering-statistikk.git",
+    "dp-meldekort": "git@github.com:navikt/dp-meldekort.git"
   }
 }
