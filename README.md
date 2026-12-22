@@ -8,13 +8,13 @@ Ligger på https://dagpenger-dokumentasjon.ansatt.nav.no/
 
 # Komme i gang
 
-[meta](https://github.com/mateodelnorte/meta) brukes til å sette opp repositories for alle microservicene.
+[meta](https://github.com/gitkb/meta) brukes til å sette opp repositories for alle microservicene.
 
 For å gjøre det litt enklere å komme i gang finnes det en [Makefile](Makefile)
-som setter opp `meta` og automatiserer. Du kan også installere `meta` globalt med `npm install -g meta`.
+som setter opp `meta` og automatiserer. Installer `meta` med `brew install gitkb/tap/meta-cli`.
 
 ```
-brew install nvm jq gh
+brew install nvm jq gh gitkb/tap/meta-cli
 git clone git@github.com:navikt/dagpenger.git
 cd dagpenger
 make sync
@@ -22,7 +22,7 @@ make sync
 
 Nå kan git brukes som normalt for hvert repo.
 
-Se [meta](https://github.com/mateodelnorte/meta) for flere kommandoer.
+Se [meta](https://github.com/gitkb/meta) for flere kommandoer.
 
 ---
 

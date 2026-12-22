@@ -1,7 +1,7 @@
 # AGENTS.md — dagpenger
 
 Dette er et **meta-repo** for Team Dagpenger i Nav. Det samler alle mikrotjenester for
-behandling av dagpengesøknader under ett tak via [meta](https://github.com/mateodelnorte/meta).
+behandling av dagpengesøknader under ett tak via [meta](https://github.com/gitkb/meta).
 Selve koden bor i hvert enkelt sub-repo; dette repoet inneholder kun konfigurasjon, skript
 og verktøy for å jobbe på tvers av dem alle.
 
@@ -14,7 +14,7 @@ Team: `teamdagpenger` (Nais namespace)
 ## Komme i gang
 
 ```bash
-brew install nvm jq gh
+brew install nvm jq gh gitkb/tap/meta-cli
 git clone git@github.com:navikt/dagpenger.git
 cd dagpenger
 make sync          # Kloner alle sub-repoer via meta
