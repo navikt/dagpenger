@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Finner og (valgfritt) merger åpne "Update images digests"-PRer (digestabot)
-# for alle repoer listet i .meta.
+# for alle repoer listet i .meta.yaml.
 #
 # Bruk:
 #   bin/merge-digest-prs.sh [--refresh] [--dry-run] [--only <repo-navn>]
@@ -18,7 +18,7 @@ set +x
 ORG="navikt"
 TITLE="Update images digests"
 CACHE_FILE="${DIGEST_PR_CACHE:-/tmp/dagpenger-digest-prs.json}"
-META_FILE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/.meta"
+META_FILE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/.meta.yaml"
 
 REFRESH=0
 DRY_RUN=0
@@ -52,11 +52,11 @@ confirm() {
 }
 
 search_prs() {
-  echo "Søker etter \"$TITLE\"-PRer i repoer fra .meta ..." >&2
+  echo "Søker etter \"$TITLE\"-PRer i repoer fra .meta.yaml ..." >&2
   local repo_args=()
   while read -r repo; do
     repo_args+=(-R "$ORG/$repo")
-  done < <(jq -r '.projects | keys[]' "$META_FILE")
+  done < <(meta --config "$META_FILE" --json project list | jq -r '.results[].data.name | select(. != ".")')
 
   gh search prs "$TITLE" "${repo_args[@]}" --state open --match title \
     --json repository,number,title,url > "$CACHE_FILE"
